@@ -15,8 +15,9 @@ Auto-tracked updates for [github.com/janilbols-w](https://github.com/janilbols-w
 
 | Repository | Description | Language | Stars | Forks | Last Push | Last Activity |
 |---|---|---|---:|---:|---|---|
-| [janilbols-w.github.io](https://github.com/janilbols-w/janilbols-w.github.io) | janilbols' github pages | Jupyter Notebook | 0 | 0 | 2026-12-23 | - |
-| [weekly-paper](https://github.com/janilbols-w/weekly-paper) | weekly paper readings collection by bot | Python | 0 | 0 | 2026-12-23 | 2026-12-18: Push (0 commits) to main |
+| [dsh-claude-subagent-stats-plugin](https://github.com/janilbols-w/dsh-claude-subagent-stats-plugin) | - | JavaScript | 0 | 0 | 2026-12-24 | - |
+| [weekly-paper](https://github.com/janilbols-w/weekly-paper) | weekly paper readings collection by bot | Python | 0 | 0 | 2026-12-24 | 2026-12-18: Push (0 commits) to main |
+| [janilbols-w.github.io](https://github.com/janilbols-w/janilbols-w.github.io) | janilbols' github pages | Jupyter Notebook | 0 | 0 | 2026-12-24 | - |
 | [gpu-serving-tuner](https://github.com/janilbols-w/gpu-serving-tuner) | - | Shell | 0 | 0 | 2026-12-01 | 2026-11-27: Push (0 commits) to main |
 | [skill-project-development-workflow](https://github.com/janilbols-w/skill-project-development-workflow) | - | - | 0 | 0 | 2026-08-28 | - |
 | [llm-workload-simulator](https://github.com/janilbols-w/llm-workload-simulator) | - | Python | 0 | 0 | 2026-08-22 | - |
@@ -94,7 +95,6 @@ Auto-tracked updates for [github.com/janilbols-w](https://github.com/janilbols-w
 | [tf-distribute-examples](https://github.com/janilbols-w/tf-distribute-examples) | examples for running data-parallel distributed training with tf.distribute package | Python | 0 | 0 | 2020-07-13 | - |
 | [examples](https://github.com/janilbols-w/examples) | A set of examples around pytorch in Vision, Text, Reinforcement Learning, etc. | Python | 0 | 0 | 2020-06-12 | - |
 | [faceswap](https://github.com/janilbols-w/faceswap) | Deepfakes Software For All | Python | 0 | 0 | 2020-02-26 | - |
-| [orion](https://github.com/janilbols-w/orion) | - | - | 0 | 0 | 2020-01-28 | - |
 
 ## Notes
 
