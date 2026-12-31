@@ -15,8 +15,8 @@ Auto-tracked updates for [github.com/janilbols-w](https://github.com/janilbols-w
 
 | Repository | Description | Language | Stars | Forks | Last Push | Last Activity |
 |---|---|---|---:|---:|---|---|
-| [weekly-paper](https://github.com/janilbols-w/weekly-paper) | weekly paper readings collection by bot | Python | 0 | 0 | 2026-12-30 | 2026-12-18: Push (0 commits) to main |
 | [janilbols-w.github.io](https://github.com/janilbols-w/janilbols-w.github.io) | janilbols' github pages | Jupyter Notebook | 0 | 0 | 2026-12-30 | - |
+| [weekly-paper](https://github.com/janilbols-w/weekly-paper) | weekly paper readings collection by bot | Python | 0 | 0 | 2026-12-30 | 2026-12-18: Push (0 commits) to main |
 | [dsh-claude-subagent-stats-plugin](https://github.com/janilbols-w/dsh-claude-subagent-stats-plugin) | - | JavaScript | 0 | 0 | 2026-12-28 | 2026-12-24: Push (0 commits) to main |
 | [gpu-serving-tuner](https://github.com/janilbols-w/gpu-serving-tuner) | - | Shell | 0 | 0 | 2026-12-01 | - |
 | [skill-project-development-workflow](https://github.com/janilbols-w/skill-project-development-workflow) | - | - | 0 | 0 | 2026-08-28 | - |
